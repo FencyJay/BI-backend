@@ -1,3 +1,5 @@
+
+
 # 智能数据分析平台
 项目在 Spring Boot 模板基础上开发
 
@@ -165,7 +167,7 @@ PUT post_v1
 
 3）开启同步任务，将数据库的帖子同步到 Elasticsearch
 
-找到 job 目录下的 `FullSyncPostToEs` 和 `IncSyncPostToEs` 文件，取消掉 `@Component` 注解的注释，再次执行程序即可触发同步：
+找到 `job/once` 目录下的 `FullSyncPostToEs` 和 `job/cycle` 目录下的 `IncSyncPostToEs` 文件，取消掉 `@Component` 注解的注释，再次执行程序即可触发同步：
 
 ```java
 // todo 取消注释开启任务
